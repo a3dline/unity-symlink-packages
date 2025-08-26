@@ -1,0 +1,21 @@
+# Rider
+bin/
+obj/
+packages/
+.idea/
+riderModule.iml
+_ReSharper.Caches/
+/unity-symlink-sli.sln.DotSettings.user
+
+# Unity
+unity-symlinks/Library/
+unity-symlinks/Logs/
+unity-symlinks/UserSettings/Layouts/default-6000.dwlt
+unity-symlinks/UserSettings/EditorUserSettings.asset
+unity-symlinks/UserSettings/Search.settings
+unity-symlinks/*.sln
+unity-symlinks/*.DotSettings.user
+unity-symlinks/*.csproj
+unity-symlinks/Temp/
+
+

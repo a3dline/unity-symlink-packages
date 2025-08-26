@@ -1,0 +1,10 @@
+{
+  "branch": "main",
+  "checkout_path": "../Library/Symlinks/repo",
+  "masks": [
+    "Assets/Feature/",
+    "Assets/Sprites/"
+  ],
+  "repository": "git@github.com:a3dline/unity-symlink-test-repository.git",
+  "unity_project_path": "../"
+}
