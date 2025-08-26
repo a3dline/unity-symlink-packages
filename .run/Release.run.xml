@@ -1,0 +1,7 @@
+﻿<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Release" type="CompoundRunConfigurationType">
+    <toRun name="Publish OSX-arm64" type="DotNetFolderPublish" />
+    <toRun name="Publish Win-x64" type="DotNetFolderPublish" />
+    <method v="2" />
+  </configuration>
+</component>
